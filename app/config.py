@@ -1,0 +1,5 @@
+import os
+
+LOG_DIRECTORY = os.getenv("LOG_DIRECTORY", "logs")
+DEFAULT_PAGE_SIZE = 20
+MAX_PAGE_SIZE = 100
